@@ -1,0 +1,20 @@
+BUILD 1/8 — TEST REPORT
+
+Passed:
+- Node syntax validation for every JavaScript module.
+- Unit tests: 2.5x game clock and 10-minute skip.
+- Unit tests: horizontal movement, AABB blocking, jump and gravity returning to floor.
+- Unit tests: interaction registry aim state and interact callback.
+- Unit tests: settings default, sanitization and localStorage persistence.
+- Static checks: local HTML references resolve, Three.js import map is pinned to 0.170.0, .nojekyll exists, required empty asset folders contain readme.txt, and supplied audio file is present.
+- Every JavaScript module is below 300 lines.
+
+Not verified:
+- Actual WebGL rendering on a physical Android device.
+- End-to-end browser automation. The execution environment blocked both localhost and file:// Chromium navigation with ERR_BLOCKED_BY_ADMINISTRATOR.
+- Actual 30 FPS on the target phone; this must be measured on-device with the optional FPS counter.
+
+Important runtime requirements:
+- Open through HTTP(S), not file://.
+- Internet access is required for the pinned Three.js CDN import.
+- The selected Three.js version requires WebGL2.
